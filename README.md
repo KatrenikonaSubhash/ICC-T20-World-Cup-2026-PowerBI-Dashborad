@@ -1,49 +1,84 @@
 # ICC-T20-World-Cup-2026-PowerBI-Dashborad
+
+
 This project analyzes the ICC Men's T20 World Cup 2026 using Power BI.
 
+
 The dashboard provides insights into:
+
+  
    Tournament Overview
+   
    Match Analysis
+   
    Team Performance
+   
    Player Statistics
+   
    Venue Analysis
+   
    Points Table
+   
    Tournament Records
 
 Tools Used :
+   
    Power BI
+   
    Power Query
+   
    DAX
+   
    Excel
 
 Dashboard Pages :
+   
    Overview
+   
    Matches
+   
    Teams
+   
    Players
+   
    Venues
+   
    Points Table
+   
    Records
 
 KPIs :
+   
    Total Matches
+   
    Total Teams
+   
    Total Runs
+   
    Total Wickets
+   
    Average Score
+   
    Win Percentage
 
 Features :
+   
    Interactive slicers
+   
    Dynamic cards
+   
    Drill-through
+   
    Custom navigation
 
 Bookmarks :
+   
    Professional UI
 
 Dataset :
+   
    Excel Dataset Included
 
 Author
+   
    Katrenikona Subhash
