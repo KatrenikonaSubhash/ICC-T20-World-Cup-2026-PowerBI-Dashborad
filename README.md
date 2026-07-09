@@ -85,7 +85,8 @@ Author
 
    Linkedin - username
    
-   inkedin.com/in/katrenikona-subhash-5a69b8271 
+   Linkedin.com/in/katrenikona-subhash-5a69b8271 
+
 
    <img width="608" height="332" alt="Dashboard_Preview png" src="https://github.com/user-attachments/assets/a3f2845d-91c5-49f4-893e-7b9634a12125" />
 
